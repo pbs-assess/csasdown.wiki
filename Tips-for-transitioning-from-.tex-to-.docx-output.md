@@ -15,8 +15,9 @@ An `# ABSTRACT` section is required for the report to render.
 Use `\newpage` instead of `\clearpage`.
 
 4. Figures:  
-There is currently a bug where the aspect ratio does not get automatically detected. Define the aspect ratio of the figure (i.e., the dimensions) and the size of the figure. 
-e.g., `fig.width=8, fig.asp=2200/3600`. `fig.width=8` seems to produce a full-width figure (presumably because the default `out.width="80%"`)
+There is currently a bug where the aspect ratio does not get automatically detected. Define the aspect ratio of the figure (i.e., the dimensions) and the size of the figure.  
+e.g., `fig.width=8, fig.asp=2200/3600`.  
+`fig.width=8` seems to produce a full-width figure (presumably because the default `out.width="80%"`)
 
 5. Tables:
 
