@@ -38,7 +38,18 @@ flextable(table_object) |>
   ftExtra::colformat_md()                              # For using Markdown code inside header or body cells (need to install ftExtra package)
 ```
 
+* Currently, formats "year" columns like all other numbers (uses a comma for thousands, e.g., "2,002"). Format "year" columns `as.character()` to avoid this issue.
+
 6. Line Break:  
 If two tables are printed back-to-back, there is no space between them by default.  
 You can add a line break to create a space between the first table and the second table's caption.  
 `\ <!-- < line break > -->`
+
+7. Landscape pages:  
+
+```
+<!---BLOCK_LANDSCAPE_START--->  
+  
+Landscape page content goes here  
+  
+<!---BLOCK_LANDSCAPE_STOP--->
