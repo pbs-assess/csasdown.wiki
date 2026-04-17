@@ -46,14 +46,8 @@ You can add a line break to create a space between the first table and the secon
 `\ <!-- < line break > -->`
 
 7. Landscape pages:  
+Landscape pages are tricky... See: https://github.com/pbs-assess/csasdown/issues/24  
 
-```
-<!---BLOCK_LANDSCAPE_START--->  
-  
-Landscape page content goes here  
-  
-<!---BLOCK_LANDSCAPE_STOP--->
-```
 
 8. Equations:  
 Equations will not be numbered unless you give them a label (e.g., `(\#eq:label)`)
