@@ -53,3 +53,6 @@ You can add a line break to create a space between the first table and the secon
 Landscape page content goes here  
   
 <!---BLOCK_LANDSCAPE_STOP--->
+
+8. Equations:  
+Equations will not be numbered unless you give them a label (e.g., `(\#eq:label)`)
